@@ -25,7 +25,7 @@ if __name__ == "__main__":
         print(subtract(a, b))
     elif op == "*":
         print(multiply(a, b))
-    elif op == "*":
+    elif op == "/":
         print(divide(a, b))
     else:
         print("Invalid operator")
